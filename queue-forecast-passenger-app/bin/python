@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Interpreter wrapper. Open OnDemand's nginx_stage points Passenger at <app>/bin/python when
+# this file exists, so this is where you pin the Python used by the app (>= 3.7, stdlib only).
+# Examples:
+#   exec /usr/bin/python3 "$@"
+#   exec /usr/bin/python3.11 "$@"
+#   exec /opt/myvenv/bin/python "$@"
+exec /usr/bin/python3 "$@"
